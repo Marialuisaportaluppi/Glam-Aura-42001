@@ -1,0 +1,6 @@
+{
+  "name": "Glam Aura Academy",
+  "description": "Portale interattivo per lo studio e l'allineamento dei requisiti ISO/IEC 42001 (AIMS - Artificial Intelligence Management System) con corsi di formazione, risposte didattiche dell'assistente AI ed esame di verifica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
